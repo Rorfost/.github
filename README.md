@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/rorfost-logo-horizontal.png" alt="Rorfost" width="360">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-reverse.svg">
+    <img src="assets/logo-color.svg" alt="Rorfost" width="320">
+  </picture>
 </p>
 
 # Rorfost GitHub files
@@ -10,4 +13,4 @@ It includes the organization profile, community rules, contribution guide, issue
 
 ## Brand assets
 
-The Rorfost logo images are in [`assets`](assets). Use the horizontal logo in wide spaces and the icon in small spaces. Keep their original shape and use a white background.
+The logo files are in [`assets`](assets). Use `logo-color` and `symbol-color` on light backgrounds, and the `reverse` files on dark ones. All versions, colors and rules are on the [brand page](https://rorfost.pages.dev/brand).
